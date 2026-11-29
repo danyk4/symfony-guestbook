@@ -23,3 +23,6 @@
 /.env.dev
 /.env.test
 /.idea
+/.php-cs-fixer.cache
+/.phpactor.json
+/.twig-cs-fixer.cache
