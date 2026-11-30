@@ -26,3 +26,5 @@
 /.php-cs-fixer.cache
 /.phpactor.json
 /.twig-cs-fixer.cache
+
+/public/uploads/
